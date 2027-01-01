@@ -42,3 +42,4 @@ export default {
     return new Response("Ozara R2 Uploader Ready", { status: 200 });
   },
 };
+
